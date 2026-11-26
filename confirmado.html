@@ -29,7 +29,7 @@
 // só mostra o resultado e limpa o endereço.
 (function () {
   var q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.replace(/^#/, ""));
-  var sist = { dengue: "Painel de Arboviroses" }[q.get("sistema")] || "sistema";
+  var sist = { dengue: "Painel da Dengue" }[q.get("sistema")] || "sistema";
   var erro = h.get("error") || q.get("error"), cod = h.get("error_code") || q.get("error_code") || "";
   if (location.hash || erro) history.replaceState(null, "", location.pathname + (q.get("sistema") ? "?sistema=" + encodeURIComponent(q.get("sistema")) : ""));
   var $ = function (id) { return document.getElementById(id); };
